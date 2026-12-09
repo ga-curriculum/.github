@@ -4,15 +4,13 @@
 
 ## Welcome
 
-This organization holds General Assembly's **public, reusable lesson modules**, linked into our Canvas courses and free for anyone to read, clone, and fork.
-
-Looking for a course? Browse the [course catalog](https://ga-curriculum.github.io/course-catalog/).
+This organization holds General Assembly's **reusable lesson modules**, linked into our Canvas courses.
 
 <img src="images/divider.png" alt="" width="120">
 
 ## Are you a student?
 
-Yes, this space is open to you. Browse any repository here and **fork** it to keep your own copy after your course ends. You don't need special access. If you're looking for a specific cohort or enterprise program, that content is private and your instructor will add you to your cohort's repository directly.
+If you're a student and you're here, this is where the repositories for your course live. You don't need any special access to **fork** and **clone** them and keep your own copy after your course ends. If you're looking for a specific cohort or enterprise program, that content is private and your instructor will add you to your cohort's repository directly.
 
 <img src="images/divider.png" alt="" width="120">
 
@@ -22,7 +20,7 @@ Need access? Use a personal GitHub account and turn on two-factor authentication
 
 <a href="https://form.asana.com/?k=1z-DuLtzVzJRM5wp7UA8JQ&amp;d=2099496100560"><img src="images/button-request-access.png" alt="Request GitHub org access" width="320"></a>
 
-Not a GA student or team member? Head to [generalassemb.ly](https://generalassemb.ly) to explore our courses and get in touch.
+Not a GA student or team member? Head to [helloga.com](https://helloga.com) to explore our courses and get in touch.
 
 <br>
 
